@@ -30,6 +30,42 @@ namespace Lab04
                 Console.WriteLine($"До совершеннолетия осталось {18 - personAge} лет");
             }
             Console.WriteLine();
+
+            Console.WriteLine("Шаг 3. else if:");
+
+            int categoryAge = 60;
+            if (categoryAge < 7)
+            {
+                Console.WriteLine("Дошкольник");
+            }
+            else if (categoryAge < 18)
+            {
+                Console.WriteLine("Школьник");
+            }
+            else if (categoryAge < 60)
+            {
+                Console.WriteLine("Взрослый");
+            }
+            else
+            {
+                Console.WriteLine("Пенсионер");
+            }
+            Console.WriteLine();
+
+            Console.WriteLine("Шаг 4. Логические операторы:");
+
+            double height = 1.4;
+            bool hasAdult = true;
+
+            if (height >= 1.5 || hasAdult)
+            {
+                Console.WriteLine("На аттракцион можно");
+            }
+            else
+            {
+                Console.WriteLine("На аттракцион нельзя");
+            }
+            Console.WriteLine();
         }
     }
 }
